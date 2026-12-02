@@ -98,9 +98,11 @@ h1 {
 ```
 
 ## SERVER SIDE PROCESSING:
+<img width="1368" height="191" alt="Screenshot 2026-12-02 221837" src="https://github.com/user-attachments/assets/c584a0aa-9711-4276-abdb-4202ed085ecc" />
 
 
 ## HOMEPAGE:
+<img width="1443" height="510" alt="Screenshot 2026-12-02 221817" src="https://github.com/user-attachments/assets/f4747074-c2ff-42b7-9ec4-01af1cc112d0" />
 
 
 ## RESULT:
